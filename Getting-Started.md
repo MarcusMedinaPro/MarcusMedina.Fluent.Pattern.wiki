@@ -37,4 +37,4 @@ bool closeEnough = "Kalle".IsSimilarTo("Kålle", threshold: 0.7); // true
 StringType type = "hej@example.com".DetectStringType(); // StringType.Email
 ```
 
-See [[API Reference]] for the full method list.
+See [API Overview](API-Overview) for the full method list, or [Advanced Usage](Advanced-Usage) for tuning `JaccardSimilarity`'s n-gram size and how `DetectStringType` resolves ambiguous input.
